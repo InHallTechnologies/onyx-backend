@@ -1,7 +1,9 @@
 from flask import Flask, jsonify
 from requests import get
+from flask_cors import CORS
 
 app = Flask(__name__)
+CORS(app)
 
 @app.route('/get-course-list')
 def get_couse_list():
