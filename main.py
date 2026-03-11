@@ -14,6 +14,7 @@ def get_couse_list():
     return jsonify(data), 200
 
 
+
 @app.route('/')
 def test_route():
     return "Hello", 200
